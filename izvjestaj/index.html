@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedagog+ (ranije Izvještaj o uspjehu) — program za pedagoga osnovne i srednje škole</title>
+<meta name="description" content="Pedagog+ (ranije Izvještaj o uspjehu): program za pedagoga osnovne i srednje škole — izvještaj o uspjehu i vladanju, preuzimanje iz e-Dnevnika, uspjeh po razredima, karton učenika, ažurnost e-Dnevnika i učenici u riziku. Windows. Proba 7 dana.">
+<!-- seo:pocetak -->
+<link rel="canonical" href="https://omerhusovic-arch.github.io/izvjestaj/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="bs_BA">
+<meta property="og:site_name" content="Pedagog+">
+<meta property="og:title" content="Pedagog+ (ranije Izvještaj o uspjehu) — program za pedagoga osnovne i srednje škole">
+<meta property="og:description" content="Pedagog+ (ranije Izvještaj o uspjehu): program za pedagoga osnovne i srednje škole — izvještaj o uspjehu i vladanju, preuzimanje iz e-Dnevnika, uspjeh po razredima, karton učenika, ažurnost e-Dnevnika i učenici u riziku. Windows. Proba 7 dana.">
+<meta property="og:url" content="https://omerhusovic-arch.github.io/izvjestaj/">
+<meta property="og:image" content="https://omerhusovic-arch.github.io/izvjestaj/reklama-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pedagog+">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://omerhusovic-arch.github.io/izvjestaj/reklama-1.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Pedagog+", "alternateName": "Izvještaj o uspjehu", "url": "https://omerhusovic-arch.github.io/izvjestaj/", "description": "Izvještaj o uspjehu: program za pedagoga osnovne i srednje škole — izvještaj o uspjehu i vladanju, preuzimanje iz e-Dnevnika, uspjeh po razredima, karton učenika, ažurnost e-Dnevnika i učenici u riziku. Windows. Proba 7 dana.", "applicationCategory": "EducationalApplication", "operatingSystem": "Windows", "inLanguage": "bs", "image": "https://omerhusovic-arch.github.io/izvjestaj/ikona.png", "screenshot": "https://omerhusovic-arch.github.io/izvjestaj/reklama-1.png", "downloadUrl": "https://github.com/omerhusovic-arch/izvjestaj/releases/latest/download/Izvjestaj-Setup.exe", "author": {"@type": "Person", "name": "Omer Husović"}}</script>
+<!-- seo:kraj -->
+<link rel="icon" href="ikona.png">
+<style>
+  :root { --poz:#0A1A2F; --panel:#11243D; --panel2:#18304F; --tekst:#E8EEF7; --sporedni:#93A3BA; --zlatna:#E8B04A; --zelena:#3FA977; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", Roboto, Arial, sans-serif; background: var(--poz); color: var(--tekst); line-height: 1.6; }
+  .omot { max-width: 940px; margin: 0 auto; padding: 0 20px; }
+  header { background: radial-gradient(circle at 20% 15%, #1C3E66 0%, var(--poz) 70%); padding: 48px 0 40px; }
+  .vrh { display: flex; gap: 26px; align-items: center; flex-wrap: wrap; }
+  .vrh img { width: 120px; height: 120px; border-radius: 26px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 44px; margin: 0; }
+  h1 i { color: var(--zlatna); font-style: italic; }
+  .podnaslov { font-size: 19px; margin: 6px 0 0; }
+  .autor { color: var(--sporedni); font-size: 14px; margin-top: 6px; }
+  .dugmad { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+  .dugme { display: inline-block; background: var(--zlatna); color: var(--poz); font-weight: 700; font-size: 18px;
+           padding: 14px 22px; border-radius: 12px; text-decoration: none; }
+  .dugme.drugo { background: var(--panel2); color: var(--tekst); }
+  .dugme:hover { filter: brightness(1.08); }
+  .mala { color: var(--sporedni); font-size: 14px; margin-top: 10px; }
+  section { padding: 34px 0; border-top: 1px solid var(--panel2); }
+  h2 { font-family: Georgia, "Times New Roman", serif; color: var(--zlatna); font-size: 27px; margin: 0 0 16px; }
+  .mreza { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+  .kartica { background: var(--panel); border-radius: 16px; padding: 18px 20px; }
+  .kartica b { display: block; font-size: 17px; margin-bottom: 4px; }
+  .kartica span { color: var(--sporedni); font-size: 15px; }
+  ol { padding-left: 22px; margin: 8px 0 0; } li { margin: 6px 0; }
+  .slika { max-width: 100%; border-radius: 14px; margin-top: 18px; }
+  .napomena { background: var(--panel); border-left: 4px solid var(--zlatna); padding: 12px 16px; border-radius: 0; margin-top: 14px; color: var(--sporedni); font-size: 15px; }
+  .galerija { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .galerija figure { margin: 0; background: var(--panel); border-radius: 14px; overflow: hidden; }
+  .galerija img { width: 100%; display: block; }
+  .galerija figcaption { padding: 10px 14px 14px; color: var(--sporedni); font-size: 14px; }
+  .galerija figcaption b { color: var(--tekst); }
+  footer { color: var(--sporedni); font-size: 14px; padding: 30px 0 40px; border-top: 1px solid var(--panel2); }
+</style>
+</head>
+<body>
+<header>
+  <div class="omot">
+    <div class="vrh">
+      <img src="ikona.png" alt="Pedagog+">
+      <div>
+        <h1>Pedagog<i>+</i></h1>
+        <p class="podnaslov">Program za pedagoga osnovne i srednje škole — izvještaj o uspjehu i vladanju za cijelu školu, podaci iz e-Dnevnika, podrška učenicima, pedagoška dokumentacija. <span style="opacity:.8">Ranije: „Izvještaj o uspjehu“.</span></p>
+        <p class="autor">Omer Husović, prof.</p>
+      </div>
+    </div>
+    <!-- 10. 12. 2026.: javno preuzimanje privremeno zatvoreno (dugmad Windows / ZIP / Mac uklonjena; vraćaju se iz git historije) -->
+    <div class="obavjestenje" style="margin-top:26px;max-width:640px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-left:5px solid #e9b949;border-radius:14px;padding:16px 20px;line-height:1.55">
+      <b style="font-size:19px">Preuzimanje je privremeno zatvoreno.</b><br>
+      Pripremamo novu verziju programa s dodatnom zaštitom podataka.
+      Postojeći korisnici i dalje normalno rade u programu. Za novu verziju i pomoć javite se:
+      <b>Viber 061 849 354</b> · <b>omerhusovic@gmail.com</b>
+    </div>
+  </div>
+</header>
+
+<main class="omot">
+  <section>
+    <h2>Šta program radi</h2>
+    <div class="mreza">
+      <div class="kartica"><b>🔄 Podaci iz e-Dnevnika</b><span>S nalogom pedagoga preuzima sva odjeljenja škole: učenike, zaključne ocjene, izostanke, razrednike i fond sati. Prijavu pamti.</span></div>
+      <div class="kartica"><b>📊 Izvještaj za vijeće</b><span>Uspjeh, vladanje, predmeti, prvi razred i broj učenika na kraju I i II polugodišta i poslije popravnih — štampa i Word.</span></div>
+      <div class="kartica"><b>🏫 Uspjeh po razredima</b><span>Odjeljenja svakog razreda, poređenje kroz školske godine s grafikonima i rang odjeljenja.</span></div>
+      <div class="kartica"><b>📇 Karton učenika</b><span>Sve ocjene s datumima, prisustvo po predmetima, izostanci i vladanje — za razgovor s roditeljima.</span></div>
+      <div class="kartica"><b>🕒 Ažurnost e-Dnevnika</b><span>Koliko je časova i ocjena upisano po predmetima i nastavnicima; podsjetnik nastavnicima jednim klikom.</span></div>
+      <div class="kartica"><b>🚩 Učenici u riziku</b><span>Rano upozorenje prije zaključivanja: prijeti negativna, jedinice, neopravdani izostanci, pad prosjeka.</span></div>
+      <div class="kartica"><b>✔ Provjera podataka</b><span>Prije izvještaja: šta nedostaje, izostanci koji se ne slažu s prisustvom na časovima (i ispravka), pogrešno preuzeto polugodište.</span></div>
+      <div class="kartica"><b>🔀 Promjene u odjeljenjima</b><span>Ko je prešao u drugo odjeljenje, ponavlja ili je otišao — u odnosu na prošlu godinu.</span></div>
+      <div class="kartica"><b>🎓 Osnovna i srednja škola</b><span>Osnovna I–IX (I razred opisno: stepen usvojenosti po predmetima) ili srednja I–IV: uspjeh po zanimanjima, smjerovi, završni III ili IV razred.</span></div>
+      <div class="kartica"><b>📥 Od razrednika</b><span>Nastavnik 2 ili školski Excel obrazac (ocjene 1–5/N, vladanje, izostanci, realizacija nastave; listovi koji se sami računaju), zajednička mapa na OneDrive-u.</span></div>
+      <div class="kartica"><b>🧩 Podrška učenicima</b><span>Baza učenika s kojima pedagog radi: evidencioni list (lista faktora rizika), IPP i IPB za popunjavanje, dnevnik podrške — sve i u Wordu, po pravilnicima USK.</span></div>
+      <div class="kartica"><b>🌱 Učenici sa poteškoćama u razvoju</b><span>Karton za prilagođeni i posebni program: mišljenja tima, razrednika i asistenta, napredak, podaci iz e-Dnevnika; u srednjoj i ITP i produženo trajanje.</span></div>
+      <div class="kartica"><b>📁 Pedagoška dokumentacija</b><span>Karton svakog nastavnika: godišnji i mjesečni planovi, pripreme, dodatna, dopunska, sekcije, IOP i usavršavanja — datumi u bojama po mjesecima.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Kako izgleda</h2>
+    <p class="mala" style="margin-top:-6px">Slike su napravljene s izmišljenom školom i učenicima. Kliknite sliku za veći prikaz.</p>
+    <div class="galerija">
+      <figure><a href="razredi.jpg"><img src="razredi.jpg" alt="Uspjeh po razredima" loading="lazy"></a>
+        <figcaption><b>Uspjeh po razredima</b> — odjeljenja, zbir razreda i škole, opći uspjeh, vladanje i izostanci.</figcaption></figure>
+      <figure><a href="poredjenje.jpg"><img src="poredjenje.jpg" alt="Poređenje godina" loading="lazy"></a>
+        <figcaption><b>Poređenje po godinama</b> — tabele i grafikoni za cijelu školu.</figcaption></figure>
+      <figure><a href="unos.jpg"><img src="unos.jpg" alt="Odjeljenje" loading="lazy"></a>
+        <figcaption><b>Odjeljenje</b> — tabela učenika, ocjene, vladanje i izostanci (iz e-Dnevnika, od razrednika ili ručno).</figcaption></figure>
+      <figure><a href="vodic.jpg"><img src="vodic.jpg" alt="Početna podešavanja" loading="lazy"></a>
+        <figcaption><b>Početna podešavanja</b> — vodič korak po korak do prvog izvještaja.</figcaption></figure>
+      <figure><a href="podrska.jpg"><img src="podrska.jpg" alt="Podrška učenicima" loading="lazy"></a>
+        <figcaption><b>🧩 Podrška učenicima</b> — baza: evidencioni list, IPP, IPB i dnevnik podrške za svakog učenika.</figcaption></figure>
+      <figure><a href="podrska-karton.jpg"><img src="podrska-karton.jpg" alt="Karton podrške" loading="lazy"></a>
+        <figcaption><b>🧩 Karton učenika</b> — redom ① evidencioni list, ② IPP, ③ IPB i dnevnik; svaki dio i u Wordu.</figcaption></figure>
+      <figure><a href="poteskoce-karton.jpg"><img src="poteskoce-karton.jpg" alt="Učenici sa poteškoćama u razvoju" loading="lazy"></a>
+        <figcaption><b>🌱 Učenici sa poteškoćama u razvoju</b> — karton s programom, predmetima i napretkom; podaci se mogu povući iz e-Dnevnika.</figcaption></figure>
+      <figure><a href="poteskoce-ss.jpg"><img src="poteskoce-ss.jpg" alt="ITP u srednjoj školi" loading="lazy"></a>
+        <figcaption><b>🌱 Srednja škola</b> — produženo trajanje programa i ITP (individualno tranzicijski program).</figcaption></figure>
+      <figure><a href="dokumentacija.jpg"><img src="dokumentacija.jpg" alt="Pedagoška dokumentacija" loading="lazy"></a>
+        <figcaption><b>📁 Pedagoška dokumentacija</b> — svi predati datumi po nastavniku, svaki mjesec svoje boje.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Instalacija (Windows)</h2>
+    <ol>
+      <li>Pokrenite fajl <b>Izvjestaj-Setup.exe</b> koji ste dobili od autora.</li>
+      <li>Ako se pojavi <b>„Windows je zaštitio vaš računar“</b>: kliknite <b>„Više informacija“</b>, pa <b>„Pokreni ipak“</b>. Program još nema digitalni potpis, zato se javlja to upozorenje.</li>
+      <li>Pri prvom pokretanju otvara se <b>🧭 Početna podešavanja</b> — škola, prijava u e-Dnevnik i preuzimanje odjeljenja.</li>
+    </ol>
+    <div class="napomena">
+      Instalacioni fajl (i ZIP verziju za računare na kojima Windows blokira instalaciju) trenutno dobijate direktno od autora:
+      Viber 061 849 354 · omerhusovic@gmail.com.
+    </div>
+    <p class="mala">Program sam javlja kad izađe nova verzija (ℹ O programu → Provjeri nove verzije).</p>
+  </section>
+
+  <section>
+    <h2>Instalacija (Mac)</h2>
+    <ol>
+      <li>Otvorite fajl <b>Pedagog-Mac.dmg</b> koji ste dobili od autora.</li>
+      <li>Prevucite program u mapu <b>Aplikacije</b> (Applications).</li>
+      <li>Prvi put: <b>desni klik na program → Otvori → Otvori</b>. Ako macOS i dalje ne dozvoli: <b>Postavke sistema → Privatnost i sigurnost → „Ipak otvori“</b>. Program nema Appleov potpis, zato se javlja to upozorenje.</li>
+      <li>Radi na Macovima s Apple M i Intel procesorom. Podaci su u mapi <b>Dokumenti/Izvjestaj</b>; nova verzija se instalira isto (prevući preko stare) — podaci ostaju.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Proba i ključ</h2>
+    <div class="kartica">
+      <b>7 dana bez ograničenja</b>
+      <span>Za dalji rad potreban je ključ, koji važi za jedan računar. U programu kliknite <b style="display:inline;color:var(--tekst)">🔑 Aktiviraj</b> —
+      tamo je kod vašeg računara i kontakt na koji ga pošaljete; dobit ćete ključ. Podaci ostaju sačuvani.</span>
+    </div>
+    <p class="mala">Pomoć: dugme „❓ Pomoć“ u gornjoj traci programa otvara cijelo uputstvo s pretragom.</p>
+  </section>
+</main>
+
+<footer class="omot">
+  Pedagog+ (ranije Izvještaj o uspjehu) · Omer Husović, prof. · kontakt u programu (ℹ O programu).
+  Program ne prikuplja i ne šalje podatke učenika — sve ostaje na vašem računaru; e-Dnevnik se samo čita.
+</footer>
+
+<script>
+  fetch("verzija.json", { cache: "no-store" }).then(r => r.json()).then(v => {
+    document.getElementById("verzija").textContent = "verzija " + v.verzija;
+  }).catch(() => {});
+</script>
+<!-- brojac:pocetak -->
+<script data-goatcounter="https://omerhusovic.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- brojac:kraj -->
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nastavnik 2 — planovi, raspored, ocjene i e-Dnevnik na jednom mjestu</title>
+<meta name="description" content="Nastavnik 2: program za nastavnike — planovi, raspored, kalendar, pripreme, ocjene i formativno praćenje, razredništvo, svjedodžbe i e-Dnevnik. Windows i Android. Proba 7 dana.">
+<!-- seo:pocetak -->
+<link rel="canonical" href="https://omerhusovic-arch.github.io/nastavnik2/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="bs_BA">
+<meta property="og:site_name" content="Nastavnik 2">
+<meta property="og:title" content="Nastavnik 2 — planovi, raspored, ocjene i e-Dnevnik na jednom mjestu">
+<meta property="og:description" content="Nastavnik 2: program za nastavnike — planovi, raspored, kalendar, pripreme, ocjene i formativno praćenje, razredništvo, svjedodžbe i e-Dnevnik. Windows i Android. Proba 7 dana.">
+<meta property="og:url" content="https://omerhusovic-arch.github.io/nastavnik2/">
+<meta property="og:image" content="https://omerhusovic-arch.github.io/nastavnik2/reklama-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nastavnik 2">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://omerhusovic-arch.github.io/nastavnik2/reklama-1.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Nastavnik 2", "url": "https://omerhusovic-arch.github.io/nastavnik2/", "description": "Nastavnik 2: program za nastavnike — planovi, raspored, kalendar, pripreme, ocjene i formativno praćenje, razredništvo, svjedodžbe i e-Dnevnik. Windows i Android. Proba 7 dana.", "applicationCategory": "EducationalApplication", "operatingSystem": "Windows, Android", "inLanguage": "bs", "image": "https://omerhusovic-arch.github.io/nastavnik2/ikona.png", "screenshot": "https://omerhusovic-arch.github.io/nastavnik2/reklama-1.png", "downloadUrl": "https://github.com/omerhusovic-arch/nastavnik2/releases/latest/download/Nastavnik2-Setup.exe", "author": {"@type": "Person", "name": "Omer Husović"}}</script>
+<!-- seo:kraj -->
+<link rel="icon" href="ikona.png">
+<style>
+  :root { --poz:#0A1A2F; --panel:#11243D; --panel2:#18304F; --tekst:#E8EEF7; --sporedni:#93A3BA; --zlatna:#E8B04A; --zelena:#3FA977; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", Roboto, Arial, sans-serif; background: var(--poz); color: var(--tekst); line-height: 1.6; }
+  .omot { max-width: 940px; margin: 0 auto; padding: 0 20px; }
+  header { background: radial-gradient(circle at 20% 15%, #1C3E66 0%, var(--poz) 70%); padding: 48px 0 40px; }
+  .vrh { display: flex; gap: 26px; align-items: center; flex-wrap: wrap; }
+  .vrh img { width: 120px; height: 120px; border-radius: 26px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 44px; margin: 0; }
+  h1 i { color: var(--zlatna); font-style: italic; }
+  .podnaslov { font-size: 19px; margin: 6px 0 0; }
+  .autor { color: var(--sporedni); font-size: 14px; margin-top: 6px; }
+  .dugmad { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+  .dugme { display: inline-block; background: var(--zlatna); color: var(--poz); font-weight: 700; font-size: 18px;
+           padding: 14px 22px; border-radius: 12px; text-decoration: none; }
+  .dugme.drugo { background: var(--panel2); color: var(--tekst); }
+  .dugme:hover { filter: brightness(1.08); }
+  .mala { color: var(--sporedni); font-size: 14px; margin-top: 10px; }
+  section { padding: 34px 0; border-top: 1px solid var(--panel2); }
+  h2 { font-family: Georgia, "Times New Roman", serif; color: var(--zlatna); font-size: 27px; margin: 0 0 16px; }
+  .mreza { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+  .kartica { background: var(--panel); border-radius: 16px; padding: 18px 20px; }
+  .kartica b { display: block; font-size: 17px; margin-bottom: 4px; }
+  .kartica span { color: var(--sporedni); font-size: 15px; }
+  ol { padding-left: 22px; margin: 8px 0 0; } li { margin: 6px 0; }
+  .slika { max-width: 100%; border-radius: 14px; margin-top: 18px; }
+  .napomena { background: var(--panel); border-left: 4px solid var(--zlatna); padding: 12px 16px; border-radius: 0; margin-top: 14px; color: var(--sporedni); font-size: 15px; }
+  .galerija { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .galerija figure { margin: 0; background: var(--panel); border-radius: 14px; overflow: hidden; }
+  .galerija img { width: 100%; display: block; }
+  .galerija figcaption { padding: 10px 14px 14px; color: var(--sporedni); font-size: 14px; }
+  .galerija figcaption b { color: var(--tekst); }
+  footer { color: var(--sporedni); font-size: 14px; padding: 30px 0 40px; border-top: 1px solid var(--panel2); }
+</style>
+</head>
+<body>
+<header>
+  <div class="omot">
+    <div class="vrh">
+      <img src="ikona.png" alt="Nastavnik 2">
+      <div>
+        <h1>Nastavnik <i>2</i></h1>
+        <p class="podnaslov">Planovi, raspored, pripreme, ocjene, razredništvo i e-Dnevnik — jedni podaci za sve.</p>
+        <p class="autor">Omer Husović, prof.</p>
+      </div>
+    </div>
+    <!-- 10. 12. 2026.: javno preuzimanje privremeno zatvoreno (dugmad Windows / Android / Mac uklonjena; vraćaju se iz git historije) -->
+    <div class="obavjestenje" style="margin-top:26px;max-width:640px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-left:5px solid #e9b949;border-radius:14px;padding:16px 20px;line-height:1.55">
+      <b style="font-size:19px">Preuzimanje je privremeno zatvoreno.</b><br>
+      Pripremamo novu verziju programa s dodatnom zaštitom podataka i poboljšanom sinhronizacijom između računara i tableta.
+      Postojeći korisnici i dalje normalno rade u programu. Za novu verziju i pomoć javite se:
+      <b>Viber 061 849 354</b> · <b>omerhusovic@gmail.com</b>
+    </div>
+  </div>
+</header>
+
+<main class="omot">
+  <section>
+    <h2>Šta Nastavnik 2 radi</h2>
+    <div class="mreza">
+      <div class="kartica"><b>📅 Planovi i raspored</b><span>Godišnji plan vezan za odjeljenja, raspored sa datumom važenja, kalendar škole. Čas se sam računa — „nije održan" pomjeri jedinice.</span></div>
+      <div class="kartica"><b>📝 Pripreme za čas</b><span>Priprema za svaki čas na jednom mjestu, izvoz u Word i PowerPoint.</span></div>
+      <div class="kartica"><b>📊 Ocjene i formativno praćenje</b><span>Ocjene, popravne, zaključne, pet elemenata formativnog praćenja i ostvarenost ishoda po času.</span></div>
+      <div class="kartica"><b>🎓 e-Dnevnik</b><span>Odjeljenja, učenike i raspored preuzima iz e-Dnevnika; upis časova i ocjena u e-Dnevnik jednim klikom.</span></div>
+      <div class="kartica"><b>👥 Razredništvo i svjedodžbe</b><span>Karton učenika, izostanci, tabela razreda, izvještaji za roditelje i zaključne ocjene za svjedodžbe.</span></div>
+      <div class="kartica"><b>💾 Vaši podaci ostaju kod vas</b><span>Sve je na vašem računaru ili tabletu, svaki dan rezervna kopija (30 dana). Program ništa ne šalje.</span></div>
+    </div>
+    <img class="slika" src="uredjaji.jpg" alt="Na računaru i na tabletu — isti podaci">
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:22px"><img style="max-width:100%;border-radius:14px" src="reklama-1.png" alt=""><img style="max-width:100%;border-radius:14px" src="reklama-2.png" alt=""></div>
+  </section>
+
+  <section>
+    <h2>Kako izgleda</h2>
+    <p class="mala" style="margin-top:-6px">Slike su napravljene s izmišljenim učenicima. Kliknite sliku za veći prikaz.</p>
+    <div class="galerija">
+      <figure><a href="danas.jpg"><img src="danas.jpg" alt="Danas" loading="lazy"></a>
+        <figcaption><b>Danas</b> — časovi dana s nastavnom jedinicom, priprema, ocjenjivanje i upis u e-Dnevnik jednim klikom.</figcaption></figure>
+      <figure><a href="planiranje.jpg"><img src="planiranje.jpg" alt="Planovi i pripreme" loading="lazy"></a>
+        <figcaption><b>Planovi i pripreme</b> — godišnji plan s terminima, mjesečni plan i izvoz u Word.</figcaption></figure>
+      <figure><a href="evidencija.jpg"><img src="evidencija.jpg" alt="Evidencija i formativno praćenje" loading="lazy"></a>
+        <figcaption><b>Evidencija i formativno</b> — ocjene po polugodištima, prosjek i zaključna, poređenje s e-Dnevnikom.</figcaption></figure>
+      <figure><a href="razred.jpg"><img src="razred.jpg" alt="Moj razred" loading="lazy"></a>
+        <figcaption><b>Moj razred</b> — tabela razreda po predmetima, izostanci, svjedodžbe i izvještaji za roditelje.</figcaption></figure>
+      <figure><a href="kalendar.jpg"><img src="kalendar.jpg" alt="Školski kalendar" loading="lazy"></a>
+        <figcaption><b>Školski kalendar</b> — praznici i raspusti; vidi se koliko je časova održano i koliko ih je ostalo.</figcaption></figure>
+      <figure><a href="raspored.jpg"><img src="raspored.jpg" alt="Raspored sati" loading="lazy"></a>
+        <figcaption><b>Raspored sati</b> — za svaku školu posebno, s promjenama od određenog datuma.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Instalacija na računar (Windows)</h2>
+    <ol>
+      <li>Pokrenite fajl <b>Nastavnik2-Setup.exe</b> koji ste dobili od autora.</li>
+      <li>Ako se pojavi <b>„Windows je zaštitio vaš računar“</b>: kliknite <b>„Više informacija“</b>, pa <b>„Pokreni ipak“</b>. Program još nema digitalni potpis, zato se javlja to upozorenje.</li>
+      <li>Na radnoj površini se pojavi prečica <b>„Nastavnik 2“</b>. Pri prvom pokretanju vodič vas vodi korak po korak — većinu podataka (odjeljenja, učenike, raspored) preuzima iz e-Dnevnika.</li>
+    </ol>
+    <div class="napomena">
+      Instalacioni fajl (i ZIP verziju za računare na kojima Windows blokira instalaciju) trenutno dobijate direktno od autora:
+      Viber 061 849 354 · omerhusovic@gmail.com.
+    </div>
+  </section>
+
+  <section>
+    <h2>Instalacija na Mac (MacBook, iMac)</h2>
+    <ol>
+      <li>Otvorite fajl <b>Nastavnik2-Mac.dmg</b> koji ste dobili od autora i mišem prevucite ikonu <b>Nastavnik2</b> na mapu <b>Applications</b> (Aplikacije). Radi na Apple M i Intel Macovima.</li>
+      <li>Prvo otvaranje: Mac javi da „ne može provjeriti“ program (nema plaćeni Appleov potpis) — kliknite <b>Done / OK</b>.</li>
+      <li>Jednom dozvolite program: meni  → <b>System Settings</b> (Postavke sistema) → <b>Privacy &amp; Security</b> → dolje „Nastavnik2 was blocked…“ → <b>Open Anyway</b> (Ipak otvori), upišite lozinku Maca i još jednom <b>Open Anyway</b>. Od tada se otvara normalno.</li>
+      <li>Mac ima svoj kod uređaja — ključ s Windowsa ili telefona ne važi za Mac. Nova verzija: novi .dmg, ponovo prevucite u Applications → <b>Replace</b> (Zamijeni); podaci ostaju u Documents → „Nastavnik 2“.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Instalacija na tablet ili telefon (Android)</h2>
+    <ol>
+      <li>Otvorite fajl <b>Nastavnik2.apk</b> koji ste dobili od autora i dozvolite instalaciju iz nepoznatih izvora (samo prvi put).</li>
+      <li>Nova verzija se instalira preko stare. Na telefonu se meni otvara dugmetom ☰ gore lijevo.</li>
+      <li>Podaci s računara: na računaru <b>Postavke → „Sačuvaj sve u jedan fajl“</b>, fajl pošaljite na tablet, pa na tabletu <b>Postavke → „Učitaj fajl s drugog uređaja“</b>.</li>
+    </ol>
+  </section>
+
+  <section id="godisnji-programi">
+    <h2>Godišnji programi za vaš predmet</h2>
+    <p>Uz Nastavnik 2 nudim i pripremljene godišnje programe za svaki predmet, uređene tako da ih program odmah prepozna.
+      Iz godišnjeg programa Nastavnik 2 sam pravi mjesečne planove, raspoređuje nastavne jedinice po vašem rasporedu i školskom kalendaru
+      i za svaki čas otvara pripremu.</p>
+    <div class="mreza">
+      <div class="kartica"><b>📚 Gotovi godišnji programi</b><span>Za vaš predmet i razred — uvezete ih u program i povežete s odjeljenjima, i planiranje je spremno.</span></div>
+      <div class="kartica"><b>📤 Pošaljite svoj program</b><span>Ako već imate svoj godišnji program (Word ili Excel), pošaljite mi ga. Prilagodit ću ga tako da ga Nastavnik 2 lako prepozna — vaš sadržaj ostaje isti, bez prepisivanja.</span></div>
+      <div class="kartica"><b>🗓 Mjesečni planovi i pripreme</b><span>Iz uvezenog programa Nastavnik 2 pravi mjesečne planove i pripreme za čas, a nastavnu jedinicu upisuje i u e-Dnevnik.</span></div>
+    </div>
+    <div class="napomena" id="kontakt"><b style="color:var(--tekst)">Kontakt:</b> <!-- kontakt:pocetak -->za ključ, godišnje programe ili pitanja o programu javite se na e-mail <a href="mailto:omerhusovic@gmail.com" style="color:var(--zlatna)" data-goatcounter-click="kontakt/email">omerhusovic@gmail.com</a> ili na Viber <a href="viber://chat?number=%2B38761849354" style="color:var(--zlatna)" data-goatcounter-click="kontakt/viber">061 849 354</a>.<!-- kontakt:kraj --></div>
+  </section>
+
+  <section>
+    <h2>Proba i ključ</h2>
+    <div class="kartica">
+      <b>7 dana bez ograničenja</b>
+      <span>Za dalji rad potreban je ključ, koji važi za jedan računar ili uređaj. U programu otvorite <b style="display:inline;color:var(--tekst)">🔑 Aktivacija</b> —
+      tamo je kod vašeg uređaja i kontakt na koji ga pošaljete; dobit ćete ključ. Podaci ostaju sačuvani.</span>
+    </div>
+    <p class="mala">Pomoć: dugme „Pomoć“ u meniju (na računaru i tipka F1) otvara uputstvo za dio programa u kojem se nalazite.</p>
+  </section>
+</main>
+
+<footer class="omot">
+  Nastavnik 2 · Omer Husović, prof. · <a href="#kontakt" style="color:var(--sporedni)">kontakt</a>: omerhusovic@gmail.com · Viber 061 849 354.
+  Program ne prikuplja i ne šalje vaše podatke — sve ostaje na vašem računaru ili uređaju.
+</footer>
+
+<script>
+  fetch("verzija.json", { cache: "no-store" }).then(r => r.json()).then(v => {
+    document.getElementById("verzija").textContent = "verzija " + v.versionName;
+  }).catch(() => {});
+</script>
+<!-- brojac:pocetak -->
+<script data-goatcounter="https://omerhusovic.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- brojac:kraj -->
+</body>
+</html>
